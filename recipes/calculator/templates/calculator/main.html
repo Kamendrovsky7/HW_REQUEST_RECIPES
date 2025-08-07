@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<p>Выберите рецепт:
+</p>
+<ul style="color: rebeccapurple; margin-left: 5px;; font-size: 35px">
+    {% for x in data %}
+    <li><a href="http://127.0.0.1:8000/{{x}}/">{{ x }}</a></li>
+    {% endfor %}
+</ul>
+</body>
+</html>
